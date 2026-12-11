@@ -1,0 +1,264 @@
+.map {
+  position: absolute;
+  top: 126.875px;
+  left: calc(16.67% + 69.125px);
+}
+
+/* ---------- lines ---------- */
+
+.map__edges {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.edge {
+  stroke: var(--cream-pure);
+  fill: none;
+  transition: opacity 0.15s;
+}
+
+.edge--1st-degree {
+  stroke-width: 8.75px;
+}
+
+.edge--2nd-degree {
+  stroke-width: 4.375px;
+}
+
+.edge--3rd-degree {
+  stroke-width: 5.25px;
+  /* Figma: dash = gap = 2x stroke width, starting on a half dash. */
+  stroke-dasharray: 10.5 10.5;
+  stroke-dashoffset: 5.25;
+}
+
+.edge--slate {
+  stroke: var(--slate);
+}
+
+.edge--company {
+  stroke: var(--company);
+  stroke-width: 4.375px;
+}
+
+.edge--faint {
+  stroke-width: 2.625px;
+  opacity: 0.45;
+}
+
+.edge--dim {
+  opacity: 0.12;
+}
+
+/* ---------- labels ---------- */
+
+.label {
+  position: absolute;
+  z-index: 2;
+  transform: translateX(-50%);
+  padding: 2.625px 7px;
+  border-radius: 3.5px;
+  background: var(--navy);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.label--person {
+  color: var(--grey);
+  font-size: 11.375px;
+}
+
+.label--company {
+  color: var(--cream);
+  font-size: 13.125px;
+  font-weight: 500;
+}
+
+.label--you {
+  color: var(--cream);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.label--dim {
+  color: color-mix(in srgb, currentColor 22%, var(--navy));
+}
+
+/* ---------- nodes ---------- */
+
+.node {
+  --c: var(--degree-1);
+  --halo: 7px;
+  position: absolute;
+  z-index: 3;
+  padding: 0;
+  transform: translate(-50%, -50%);
+  background: var(--c);
+  box-shadow: 0 0 0 var(--halo) var(--navy);
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+/* Bigger invisible hit area so the 13px nodes are easy to hover. */
+.node::before {
+  content: '';
+  position: absolute;
+  inset: -8px;
+}
+
+/* Hover / selected rings, from the Figma node states. */
+.node::after {
+  content: '';
+  position: absolute;
+  inset: -8.1px;
+  border: 3.6px solid #fff;
+  border-radius: inherit;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.node:hover::after,
+.node--hover::after {
+  opacity: 1;
+}
+
+.node--selected {
+  z-index: 4;
+}
+
+.node--selected::after {
+  inset: -12px;
+  border: 6px solid #d8a7ff;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.77);
+  opacity: 1;
+}
+
+.node--dim {
+  background: color-mix(in srgb, var(--c) 22%, var(--navy));
+}
+
+.node--you {
+  --c: var(--you);
+}
+
+.node--degree-1 {
+  --c: var(--degree-1);
+}
+
+.node--degree-2 {
+  --c: var(--degree-2);
+}
+
+.node--degree-3 {
+  --c: var(--degree-3);
+}
+
+.node--company {
+  --c: var(--company);
+  --halo: 0px;
+  box-sizing: border-box;
+  border: 3.5px solid var(--navy);
+  border-radius: 50%;
+}
+
+.node--company::after {
+  inset: -11.6px;
+}
+
+.node--company.node--selected::after {
+  inset: -15.5px;
+}
+
+.node__icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  height: 32px;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.node--dim .node__icon {
+  opacity: 0.5;
+}
+
+.node__badge {
+  position: absolute;
+  top: -4.8px;
+  left: 51.2px;
+  width: 26.25px;
+  height: 26.25px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2.625px solid var(--navy);
+  border-radius: 50%;
+  background: var(--coral);
+  color: var(--navy);
+  font-size: 13.125px;
+  font-weight: 500;
+  pointer-events: none;
+}
+
+.node--dim .node__badge {
+  background: color-mix(in srgb, var(--coral) 22%, var(--navy));
+  color: color-mix(in srgb, var(--navy) 22%, var(--coral));
+}
+
+/* Small card that follows a node while the pointer is on it. */
+.hovercard {
+  position: absolute;
+  z-index: 6;
+  transform: translateY(-50%);
+  padding: 23px;
+  background: var(--cream);
+  color: var(--navy);
+}
+.hovercard__avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 63px;
+  height: 63px;
+  background: var(--you);
+  font-family: 'Martian Mono', monospace;
+  font-size: 31.5px;
+  font-weight: 600;
+  letter-spacing: -0.63px;
+}
+.hovercard__name {
+  margin: 12px 0 0;
+  font-family: 'Elms Sans', 'Space Grotesk', sans-serif;
+  font-size: 29px;
+  font-weight: 600;
+  letter-spacing: -0.58px;
+  line-height: 1.1;
+}
+.hovercard__role {
+  margin: 4px 0 12px;
+  font-size: 14px;
+  letter-spacing: -0.28px;
+}
+.hovercard__actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.hovercard__view {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border: 0.875px solid var(--navy);
+  background: var(--coral);
+  box-shadow: 2.6px 2.6px 0 var(--navy);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.21px;
+  text-transform: uppercase;
+  cursor: pointer;
+}

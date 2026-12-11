@@ -1,0 +1,259 @@
+.cpage {
+  position: relative;
+  width: 100%;
+  min-width: 1512px;
+  min-height: 982px;
+  padding: 111px 0 0;
+  background: var(--navy);
+}
+
+.cpage__card {
+  position: relative;
+  width: 1207px;
+  min-height: 871px;
+  margin: 0 auto;
+  padding: 21px 23px 48px;
+  background: var(--cream);
+  color: var(--navy);
+}
+
+.cpage__back {
+  display: block;
+  margin-bottom: 14px;
+  color: var(--navy);
+  cursor: pointer;
+}
+
+.cpage__banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 242px;
+  background: #fff;
+  --a: linear-gradient(160deg, #cfe3f5 0 28%, #7fa35b 28% 52%, #3f6b34 52%);
+  --b: radial-gradient(circle at 30% 30%, #e24a3b, #f4c542 40%, #7ec36b 70%, #4aa05a);
+  --c: repeating-linear-gradient(135deg, #1f4aa8 0 10px, #3c6ad0 10px 12px);
+}
+.cpage__banner--gigi {
+  --a: linear-gradient(160deg, #ffe3d2 0 40%, #f58f6a 40% 70%, #8a3b3b 70%);
+  --b: radial-gradient(circle at 60% 40%, #5b8def, #b99bff 50%, #ff9bd0);
+  --c: repeating-linear-gradient(90deg, #202938 0 14px, #3a4c69 14px 18px);
+}
+.cpage__banner--par {
+  --a: linear-gradient(180deg, #bfe8c5 0 35%, #4fa860 35% 70%, #1f5a3a 70%);
+  --b: radial-gradient(circle at 40% 60%, #ffd966, #8fd18f 55%, #2f7a4f);
+  --c: repeating-linear-gradient(45deg, #2f7a4f 0 10px, #62b57f 10px 12px);
+}
+.cpage__banner--bl {
+  --a: linear-gradient(160deg, #ffe8a8 0 30%, #ff9b8e 30% 65%, #c4506a 65%);
+  --b: radial-gradient(circle at 50% 50%, #fff2b8, #ffb86b 50%, #ff7a8a);
+  --c: repeating-linear-gradient(135deg, #a093ff 0 10px, #c9c1ff 10px 12px);
+}
+
+.cpage__shot--a {
+  width: 195px;
+  height: 168px;
+  background: var(--a);
+  align-self: flex-end;
+}
+.cpage__shot--b {
+  width: 240px;
+  height: 168px;
+  background: var(--b);
+  align-self: flex-start;
+  margin-top: 0;
+}
+.cpage__shot--c {
+  width: 201px;
+  height: 162px;
+  background: var(--c);
+  align-self: flex-end;
+  margin-right: 110px;
+}
+.cpage__dot {
+  width: 20px;
+  height: 20px;
+  background: #1565ff;
+}
+
+.cpage__head {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin-top: 21px;
+}
+
+.cpage__logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 63px;
+  height: 63px;
+  background: #ffcd17;
+  font-family: 'Martian Mono', monospace;
+  font-size: 31.5px;
+  font-weight: 600;
+  letter-spacing: -0.63px;
+}
+
+.cpage__title h1 {
+  margin: 0;
+  font-family: 'Elms Sans', 'Space Grotesk', sans-serif;
+  font-size: 31.5px;
+  font-weight: 600;
+  letter-spacing: -0.63px;
+  line-height: 1.1;
+}
+.cpage__title p {
+  margin: 4px 0 0;
+  font-size: 15.75px;
+}
+
+.cpage__actions {
+  display: flex;
+  align-items: center;
+  gap: 21px;
+  margin-left: auto;
+}
+
+.cpage__contact {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  background: var(--coral);
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.cpage__in {
+  font-family: 'Martian Mono', monospace;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.cpage__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 14px;
+}
+.cpage__size,
+.cpage__tag {
+  padding: 4px 10px;
+  border: 1.75px solid var(--navy);
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+.cpage__tag {
+  border-width: 0.875px;
+}
+
+.cpage__section {
+  margin-top: 28px;
+}
+.cpage__section h2 {
+  margin: 0 0 10px;
+  font-size: 15.75px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+.cpage__people {
+  display: flex;
+  gap: 14px;
+}
+.cpage__person {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+.cpage__avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 63px;
+  height: 63px;
+  background: var(--you);
+  font-family: 'Martian Mono', monospace;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.cpage__about {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.cpage__jobs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.jobcard {
+  position: relative;
+  display: flex;
+  gap: 11px;
+  width: 308px;
+  padding: 11px;
+  border: 1px solid var(--navy);
+  background: var(--cream);
+  color: var(--navy);
+  text-align: left;
+  cursor: pointer;
+}
+.jobcard:hover {
+  background: #fff;
+}
+.jobcard__logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  background: var(--you);
+  font-family: 'Martian Mono', monospace;
+  font-size: 12px;
+  font-weight: 600;
+}
+.jobcard__body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.jobcard__title {
+  max-width: 150px;
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: -0.4px;
+  line-height: 1.1;
+}
+.jobcard__company {
+  color: #5d6572;
+  font-size: 12px;
+}
+.jobcard__meta {
+  display: flex;
+  gap: 9px;
+  margin-top: 4px;
+  font-size: 10px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+.jobcard__date {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  font-size: 10px;
+  font-weight: 500;
+  text-transform: uppercase;
+}

@@ -1,0 +1,50 @@
+@import '@fontsource/space-grotesk/400.css';
+@import '@fontsource/space-grotesk/500.css';
+@import '@fontsource/space-grotesk/700.css';
+@import '@fontsource/elms-sans/600.css';
+@import '@fontsource/martian-mono/600.css';
+
+:root {
+  --navy: #202938;
+  --cream: #f9f7f1;
+  --cream-pure: #fff;
+  --degree-1: #a093ff;
+  --degree-2: #5fe4ff;
+  --degree-3: #68f18d;
+  --you: #ff8ec6;
+  --coral: #ff9b8e;
+  --company: #ffcd17;
+  --grey: #a4a8ae;
+  --slate: #3a4c69;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--navy);
+  color: var(--cream);
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-weight: 400;
+  line-height: normal;
+  overflow-x: auto;
+}
+
+button {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+}

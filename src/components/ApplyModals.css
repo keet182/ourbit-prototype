@@ -1,0 +1,55 @@
+.am__label {
+  margin: 0 0 8px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+.am__box {
+  margin: 0 0 18px;
+  padding: 11px 14px;
+  border-left: 4px solid #ff5a3c;
+  background: #e5e3da;
+  font-size: 13px;
+  line-height: 18px;
+}
+
+.am__check {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 21px;
+  font-size: 13px;
+  line-height: 18px;
+  cursor: pointer;
+}
+.am__check input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+.am__tick {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--navy);
+  background: var(--cream);
+}
+.am__tick--on {
+  background: var(--navy);
+}
+.am__tick i {
+  width: 8px;
+  height: 8px;
+  background: var(--cream);
+}
+.am__check input:focus-visible ~ .am__tick {
+  outline: 2px solid #ff5a3c;
+  outline-offset: 2px;
+}

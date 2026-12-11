@@ -1,0 +1,72 @@
+/* Measured from the Figma banner: 690 x 152, top 117, right 31 on the 1512 x 982 frame. */
+.banner {
+  position: fixed;
+  top: 100px;
+  right: 28px;
+  z-index: 20;
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  width: 500px;
+  height: 112px;
+  padding: 18px 30px 0 24px;
+  background: var(--cream);
+  color: var(--navy);
+  animation: banner-in 0.28s ease-out;
+}
+
+@keyframes banner-in {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.banner__avatar {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  background: var(--you);
+  font-family: 'Martian Mono', monospace;
+  font-size: 29px;
+  font-weight: 600;
+  letter-spacing: -0.58px;
+}
+.banner__text {
+  flex: 1;
+}
+.banner__title {
+  margin: 0 0 4px;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 22px;
+  letter-spacing: -0.36px;
+}
+.banner__body {
+  margin: 0 0 9px;
+  font-size: 13px;
+  line-height: 16px;
+}
+.banner__action {
+  height: 26px;
+  padding: 0 14px;
+  background: var(--coral);
+  color: var(--navy);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.banner__close {
+  position: absolute;
+  top: 18px;
+  right: 24px;
+  display: block;
+  cursor: pointer;
+}

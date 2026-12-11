@@ -1,0 +1,169 @@
+/* Dim layer over the whole page, with the dialog centred in the 1512 x 982 frame. */
+.dim {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(32, 41, 56, 0.5);
+}
+
+/* Centred in the window, whatever its size. */
+.modal {
+  width: 453px;
+  padding: 21px 22px 29px;
+  background: var(--cream);
+  color: var(--navy);
+}
+
+.modal__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 21px;
+}
+
+.modal__title {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 500;
+  letter-spacing: -0.42px;
+}
+
+.modal__close {
+  display: block;
+  cursor: pointer;
+}
+
+.modal__label {
+  margin: 0 0 8px;
+  font-size: 15px;
+  font-weight: 400;
+  color: #3a4c69;
+}
+
+.quote {
+  margin: 0 0 18px;
+  padding: 11px 12px;
+  border: 0.875px solid var(--navy);
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.modal__body {
+  margin: 0 0 21px;
+  font-size: 14px;
+  line-height: 18px;
+}
+
+.modal__cta {
+  padding: 7px 21px;
+  background: var(--coral);
+  color: var(--navy);
+  font-size: 21px;
+  font-weight: 500;
+  letter-spacing: -0.42px;
+  cursor: pointer;
+}
+
+/* Add to network: profile-style card with a note box */
+.modal--add {
+  padding-bottom: 28px;
+}
+.add__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15.75px;
+}
+.add__avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 63px;
+  height: 63px;
+  margin-bottom: 10.5px;
+  background: var(--you);
+  font-family: 'Martian Mono', monospace;
+  font-size: 31.5px;
+  font-weight: 600;
+  letter-spacing: -0.63px;
+}
+.add__name {
+  margin: 0;
+  font-family: 'Elms Sans', sans-serif;
+  font-size: 31.5px;
+  font-weight: 600;
+  letter-spacing: -0.63px;
+}
+.add__role {
+  margin: 1.75px 0 10.5px;
+  font-size: 14px;
+  letter-spacing: -0.28px;
+}
+.add__links {
+  display: flex;
+  align-items: center;
+  gap: 90px;
+}
+.passport {
+  padding: 7px 10.5px;
+  border: 0.875px solid var(--navy);
+  background: var(--coral);
+  box-shadow: 2.625px 2.625px 0 var(--navy);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.21px;
+  text-transform: uppercase;
+}
+.add__close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38.5px;
+  height: 38.5px;
+  border: 1.75px solid var(--navy);
+  cursor: pointer;
+}
+.add__label {
+  display: block;
+  margin-bottom: 15.75px;
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.21px;
+  text-transform: uppercase;
+}
+.add__note {
+  display: block;
+  width: 100%;
+  height: 90px;
+  margin: 0 0 15.75px;
+  padding: 10.5px;
+  border: 0.875px solid var(--grey);
+  background: none;
+  resize: none;
+  color: var(--navy);
+  font: inherit;
+  font-size: 12px;
+  outline: none;
+}
+.add__note::placeholder {
+  color: var(--grey);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.21px;
+  text-transform: uppercase;
+}
+
+.modal--sent {
+  padding-bottom: 28px;
+}
+.modal--sent .modal__head {
+  margin-bottom: 15.75px;
+}
+.modal__body--tight {
+  margin: 0;
+  font-weight: 300;
+  letter-spacing: -0.28px;
+}

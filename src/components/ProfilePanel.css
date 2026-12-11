@@ -1,0 +1,367 @@
+.profile {
+  position: absolute;
+  z-index: 10;
+  /* top/left are set from the node's position by usePanelPosition */
+  width: 453.25px;
+  display: flex;
+  flex-direction: column;
+  gap: 15.75px;
+  padding: 21px;
+  border: 1.75px solid var(--cream);
+  background: var(--cream);
+  color: var(--navy);
+}
+
+.profile__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.profile__header {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 237px;
+}
+
+.profile__identity {
+  display: flex;
+  flex-direction: column;
+  gap: 10.5px;
+}
+
+.profile__avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 63px;
+  height: 63px;
+  background: var(--you);
+  font-family: 'Martian Mono', monospace;
+  font-size: 31.5px;
+  font-weight: 600;
+  letter-spacing: -0.63px;
+}
+
+.profile__name-block {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75px;
+  white-space: nowrap;
+}
+
+.profile__name {
+  margin: 0;
+  font-family: 'Elms Sans', 'Space Grotesk', sans-serif;
+  font-size: 31.5px;
+  font-weight: 600;
+  letter-spacing: -0.63px;
+}
+
+.profile__role {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: -0.28px;
+}
+
+.profile__passport-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.profile__passport {
+  display: flex;
+  align-items: center;
+  gap: 10.5px;
+  padding: 7px 10.5px;
+  border: 0.875px solid var(--navy);
+  background: var(--coral);
+  box-shadow: 2.625px 2.625px 0 var(--navy);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.21px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.profile__share {
+  display: block;
+  cursor: pointer;
+}
+
+.profile__openness {
+  display: flex;
+  gap: 21px;
+}
+
+.profile__openness-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.profile__micro-label {
+  margin: 0;
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.21px;
+  text-transform: uppercase;
+}
+
+.profile__chip-icons {
+  display: flex;
+  gap: 7px;
+}
+
+.chip-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  color: var(--navy);
+}
+
+.chip-icon--coffee {
+  background: #9af7c9;
+}
+
+.chip-icon--portfolio {
+  background: var(--you);
+}
+
+.chip-icon--work {
+  background: #aabbff;
+}
+
+.chip-icon--mentorship {
+  background: #d8a7ff;
+}
+
+.profile__close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38.5px;
+  height: 38.5px;
+  border: 1.75px solid var(--navy);
+  background: var(--cream);
+  cursor: pointer;
+}
+
+.profile__close:hover {
+  background: #fff;
+}
+
+.profile__section {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.profile__label {
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.28px;
+  text-transform: uppercase;
+}
+
+.profile__label--path {
+  padding: 3.5px 0;
+}
+
+.profile__label b {
+  font-weight: 700;
+}
+
+.profile__path {
+  display: flex;
+  align-items: center;
+  gap: 5.25px;
+  flex-wrap: wrap;
+}
+
+.path-step {
+  display: flex;
+  align-items: center;
+  gap: 5.25px;
+}
+
+.path-chip,
+.degree-badge {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.28px;
+  text-transform: uppercase;
+}
+
+.path-chip {
+  padding: 3.5px 7px;
+  border: 0.875px solid var(--cream);
+  background: var(--navy);
+  color: var(--cream);
+}
+
+.degree-badge {
+  padding: 4.375px 8.75px;
+  color: var(--navy);
+}
+
+.degree-badge--1 {
+  background: var(--degree-1);
+}
+
+.degree-badge--2 {
+  background: var(--degree-2);
+}
+
+.degree-badge--3 {
+  background: var(--degree-3);
+}
+
+.profile__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5.25px;
+}
+
+.tag-chip {
+  padding: 3.5px 8.75px;
+  border: 1.75px solid var(--navy);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.21px;
+  text-transform: uppercase;
+}
+
+.profile__portfolio {
+  display: flex;
+  gap: 5.25px;
+}
+
+.thumb {
+  position: relative;
+  flex: 1;
+  height: 70px;
+  background: #d9d6cd;
+}
+
+.thumb::before,
+.thumb::after {
+  content: '';
+  position: absolute;
+  background: #a9a59a;
+}
+
+.thumb::before {
+  left: 26.25px;
+  top: 35px;
+  width: 52.5px;
+  height: 21px;
+}
+
+.thumb::after {
+  left: 68.25px;
+  top: 15.75px;
+  width: 10.5px;
+  height: 10.5px;
+}
+
+.profile__buttons {
+  display: flex;
+  gap: 8.75px;
+}
+
+.btn {
+  flex: 1;
+  padding: 7px 21px;
+  font-size: 21px;
+  font-weight: 500;
+  letter-spacing: -0.42px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.btn--dark {
+  border: 0.875px solid var(--cream);
+  background: var(--navy);
+  color: #fff;
+}
+
+.btn--light {
+  flex: none;
+  border: 0.875px solid var(--navy);
+  background: var(--cream);
+  color: var(--navy);
+}
+
+
+.profile__visibility {
+  display: flex;
+  align-items: center;
+  gap: 8.75px;
+  font-size: 14px;
+  letter-spacing: -0.28px;
+}
+
+.toggle {
+  display: flex;
+  justify-content: flex-end;
+  width: 38.5px;
+  height: 21px;
+  padding: 2.625px;
+  background: var(--navy);
+}
+
+.toggle__knob {
+  width: 15.75px;
+  height: 15.75px;
+  background: #fff;
+}
+
+.btn--icon {
+  display: flex;
+  align-items: center;
+  gap: 8.75px;
+  padding: 7px 10.5px;
+}
+
+/* Company profiles use the larger 518px panel: the same layout at 8/7 scale. */
+.profile--company {
+  zoom: 1.142857;
+}
+
+.project {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 7px;
+  margin: 0;
+}
+
+.project .thumb {
+  flex: none;
+}
+
+.profile__avatar--company {
+  background: var(--company);
+}
+
+/* Pending intro: greyed status on the left, withdraw on the right. */
+.btn--pending {
+  flex: 1;
+  color: var(--grey);
+  border-color: var(--grey);
+  cursor: default;
+}
+
+.btn--outline {
+  flex: 1;
+  border: 0.875px solid var(--navy);
+  background: var(--cream);
+  color: var(--navy);
+}
